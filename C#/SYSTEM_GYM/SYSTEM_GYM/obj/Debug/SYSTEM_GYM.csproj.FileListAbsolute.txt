@@ -1,0 +1,10 @@
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\bin\Debug\SYSTEM_GYM.exe.config
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\bin\Debug\SYSTEM_GYM.exe
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\bin\Debug\SYSTEM_GYM.pdb
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.csproj.AssemblyReference.cache
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.Form1.resources
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.Properties.Resources.resources
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.csproj.GenerateResource.cache
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.csproj.CoreCompileInputs.cache
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.exe
+F:\SCHOOL\C#\SYSTEM_GYM\SYSTEM_GYM\obj\Debug\SYSTEM_GYM.pdb
